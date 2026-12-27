@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.kubi.band",
+    "restype": "quick_app",
+    "name": "苦逼冒险家",
+    "description": "**《苦逼冒险者》—— 戴在手腕上的生存冒险**\n\n你独自在荒野醒来，没有装备、没有队友，只有一条命。探索、采集、建造、下地牢——活着，就是胜利。\n\n- **生存五维**：生命 / 饥饿 / 口渴 / 精力 / 理智，任何一项归零都可能要你的命\n- **昼夜系统**：白天探索，夜晚危险；天黑后探索和地牢都更凶险\n- **资源循环**：砍木头、凿石头、采浆果、打清水，攒材料造石斧、石镐和床铺\n- **地牢冒险**：赢了带走铁和金币、层层深入；输了掉血又掉理智\n- **本地存档**：点「存档」保存进度，退出后随时继续\n\n适配 **小米手环 9 Pro**（Vela 快应用）：336×480 单屏操作，包体轻量，文字生存，越活越上头。\n\n买断制：一次付费，**永久使用**。",
+    "preview": [
+      "media/QQ_2026-12-27_11-07-29.png",
+      "media/QQ_2026-12-27_11-07-57.png",
+      "media/redmi_watch-2026-12-27-11-08-06.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover_3x2.png",
+    "author": [
+      {
+        "name": "cheng_1115",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0",
+      "file_name": "downloads/com.kubi.band.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
